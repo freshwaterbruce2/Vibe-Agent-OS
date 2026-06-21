@@ -1,0 +1,6 @@
+{
+  "name": "Agent Self-Improvement Research Hub",
+  "description": "An interactive, deep-dive research report and architecture simulator exploring state-of-the-art memory, feedback loops, and consolidation patterns for LLM coding agents.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
